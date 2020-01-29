@@ -1,4 +1,4 @@
-## building jar file
+### building jar file
 [file - project structure - artifacts - '+' - jar - existing... + ***]
 ***: modify the path: src/main/resources //change the "java" to "resources
 
