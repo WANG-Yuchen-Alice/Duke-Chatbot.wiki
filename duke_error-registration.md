@@ -13,3 +13,13 @@ when split the read line, wanted to divided by " | "
 ### print out the special characters
 look up at this website:
 https://www.w3.org/TR/MathML2/isopub.html
+
+### GUI scale the content
+DialogBox.fxml -> Hbox -> layout -> 
+Min Width: USE-COMPUTED_SIZE
+Min Height: USE_PREF_SIZE
+Pref Width: 400
+Pref Height: USE_COMPUTED_SIZE
+Max Width: USE_PREF_SIZE
+Max Height: MAX_VALUE
+
