@@ -23,3 +23,9 @@ Pref Height: USE_COMPUTED_SIZE
 Max Width: USE_PREF_SIZE
 Max Height: MAX_VALUE
 
+### Gradle checkstyle
+`gradlew checkstyleMain checkstyleTest`
+
+### Gradle build jar file
+`gradlew shadowJar`
+`java -jar {jarName}`
